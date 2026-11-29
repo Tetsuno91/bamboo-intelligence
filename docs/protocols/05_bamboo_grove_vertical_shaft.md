@@ -33,20 +33,25 @@
 ## 2. Field Trial (2026-11-29): Bamboo Grove Vertical Shaft Installation / 現場施工実績：竹林縦穴打設
 
 * **Site Diagnosis / 現場診断:**
-  * Residual chemical fertilizer salts formed a compacted, biologically dead **surface salt-accumulation layer** (*Kegarechi* cap), resulting in degraded surface rhizomes (`IMG_9749.jpg`) and sluggish spring bamboo shoot emergence—even though healthy brown subsoil remained intact beneath the surface layer.
-  * 過去の化学肥料による**表層の塩類蓄積層**が健全な下層土との循環を遮断し、地表付近の地下茎の衰退（`IMG_9749.jpg`）と春のタケノコ発生停滞を引き起こしていた。
+  * Residual chemical fertilizer salts formed a compacted, biologically dead **surface salt-accumulation layer** (*Kegarechi* cap), resulting in degraded surface rhizomes (`IMG_9749.JPG`) and sluggish spring bamboo shoot emergence—even though healthy brown subsoil remained intact beneath the surface layer.
+  * 過去の化学肥料による**表層の塩類蓄積層**が健全な下層土との循環を遮断し、地表付近の地下茎の衰退（`IMG_9749.JPG`）と春のタケノコ発生停滞を引き起こしていた。
 * **Execution & Measured Benchmarks / 施工と実測データ:**
-  * Using a handheld engine auger, vertical shafts were drilled cleanly through the dark surface humic/salt layer (`IMG_9742.jpg`) into the healthy brown subsoil (`IMG_9743.jpg`) to a verified depth of **60 cm** (`IMG_9752.jpg`), carefully avoiding living rhizomes (`IMG_9749.jpg`).
+  * Using a handheld engine auger, vertical shafts were drilled cleanly through the dark surface humic/salt layer (`IMG_9742.JPG`) into the healthy brown subsoil (`IMG_9743.JPG`) to a verified depth of **60 cm** (`IMG_9752.JPG`), carefully avoiding living rhizomes (`IMG_9749.JPG`).
   * **300 L (0.3 m³ = 150 shafts at 2.0 L/shaft)** was drilled and backfilled to the surface with porous bamboo biochar in **2.0 hours total** (**75 shafts/hr**; **600 shafts / 8h day**)—3× faster than the initial 200 shafts/day baseline.
-  * エンジンオーガーで表層の腐植・塩類層（`IMG_9742.jpg`）から下層の褐色健全土（`IMG_9743.jpg`）まで貫通し、コンベックス実測で **深度60cm**（`IMG_9752.jpg`）を確認。生きた地下茎を保全しながら **300L（0.3㎥・150穴＠2.0L/穴）を穿孔＋充填あわせて2時間**（75穴/時・8時間換算 **600穴/日**）で施工完了。
+  * エンジンオーガーで表層の腐植・塩類層（`IMG_9742.JPG`）から下層の褐色健全土（`IMG_9743.JPG`）まで貫通し、コンベックス実測で **深度60cm**（`IMG_9752.JPG`）を確認。生きた地下茎を保全しながら **300L（0.3㎥・150穴＠2.0L/穴）を穿孔＋充填あわせて2時間**（75穴/時・8時間換算 **600穴/日**）で施工完了。
 
 ### Fixed-Point Photographic Evidence / 定点施工エビデンス
-* `IMG_9741.jpg` — Pre-installation Moso bamboo grove (Fixed-Point Before / 施工前・定点)
-* `IMG_9751.jpg` — Grid drilling completed across the slope (Fixed-Point Drilled / 縦穴グリッド穿孔後・定点)
-* `IMG_9754.jpg` — Porous bamboo biochar backfilling completed (Fixed-Point After / 竹炭充填完了・定点)
-* `IMG_9742.jpg` / `IMG_9743.jpg` — Penetration from dark surface layer into healthy brown subsoil（表土から下層褐色土への穿孔貫通）
-* `IMG_9752.jpg` — Tape-measure verification of 60 cm shaft depth（コンベックスによる深度60cm実測確認）
-* `IMG_9749.jpg` — Degraded surface rhizome preserved intact alongside drilled shafts（表層の傷んだ地下茎を保全しながら周辺へ打設）
+
+#### 1. Fixed-Point Progression (Before → Drilled → After) / 定点推移（施工前 → 穿孔後 → 充填後）
+![Pre-installation Moso bamboo grove / 施工前・定点](IMG_9741.JPG)
+![Grid drilling completed across the slope / 縦穴グリッド穿孔後・定点](IMG_9751.JPG)
+![Porous bamboo biochar backfilling completed / 竹炭充填完了・定点](IMG_9754.JPG)
+
+#### 2. Soil Profile, Depth Verification & Rhizome Preservation / 土層貫通・深度60cm実測・地下茎保全
+![Penetration of dark surface layer / 表土の穿孔開始](IMG_9742.JPG)
+![Penetration into healthy brown subsoil / 下層褐色土への貫通](IMG_9743.JPG)
+![Tape-measure verification of 60 cm shaft depth / コンベックスによる深度60cm実測確認](IMG_9752.JPG)
+![Degraded surface rhizome preserved intact alongside drilled shafts / 表層の傷んだ地下茎を保全しながら周辺へ打設](IMG_9749.JPG)
 
 ---
 
