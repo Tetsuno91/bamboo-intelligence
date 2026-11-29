@@ -21,7 +21,8 @@
 - [Protocol 02: Spent Shiitake Logs in Bamboo Forest / 廃ほだ木×竹林の腐植循環](./docs/2021_noyorin_baseline/protocols/02_shiitake_logs_to_bamboo.md)
 - [Protocol 03: Porous Bamboo Charcoal Bed for Shiitake Log Incubation / ポーラス竹炭ベッドによる原木シイタケ仮伏せ](./docs/2021_noyorin_baseline/protocols/03_charcoal_bed_shiitake_incubation.md)
 - [Protocol 04: Bare Subsoil Recovery with Bamboo Chip Compost Only (Haruka & Nabana) / 竹チップ堆肥単独による裸地再生（はるか・なばな）](./docs/2021_noyorin_baseline/protocols/04_bamboo_compost_bare_soil_recovery.md)
-
+* [Protocol 05: 竹林縦穴打設 / 60 cm Vertical Biochar Shafts in Bamboo Grove](docs/protocols/05_bamboo_grove_vertical_shaft.md)
+  
 ### 🪵 Roots & Lineage / ルーツと系譜
 ![賀茂林業研究會の看板と大鋸](DSC_0035.jpg)
 
