@@ -106,13 +106,24 @@ This open-source protocol provides a field-tested, **energy-positive (EROI > 1)*
 ![残存炭床とポリタンクスケール比較](IMG_9726.JPG)
 
 * **1バッチあたりの実測容積（約4.0㎥以上）**：60L袋にて軽トラ積載16袋＋手前9袋＝計25袋（1.5㎥）を回収済み。赤いポリ容器をスケールとした残存炭床を含め、総量4.0㎥（4,000L）以上を確保。
-* **重量・CO2固定換算**：かさ比重250kg/㎥として推定重量約1,000kg（1.0t）、CO2長期固定換算で約3.7t規模。
-* **縦穴（6cm×60cm）への投入換算**：穴の純容積（約1.7L）＋上部の盛りを含め実効 **2.0L／穴** として算出。60L袋1袋で **30穴分**、今回の4.0㎥バッチで **約2,000穴分** に相当する。
-* **投入燃料の実測（集材距離が短い最適ポイントでの施工）**：
-  * バックホー（ヤンマーB5）：軽油 12 L
-  * 小型チェーンソー：燃料3回給油（約0.8〜1.0 L目安）＋チェーンオイル
-  * エンジンポンプ（消火・急冷用）：ガソリン 1.5 L
-* **実測カーボン収支（現場燃料排出 vs 炭化固定）**：上記燃料の燃焼によるCO2排出量は合計 **約37 kg**（軽油2.58kg/L、ガソリン2.32kg/L換算）。4.0㎥バッチのCO2長期固定量（約3,700 kg）に対する投入エネルギー由来の排出は **約1%（排出：固定 ≒ 1：100）** に抑えられており、重力集材と直下炭化の組み合わせによる高いエネルギー効率を実証した。
+
+- **縦穴（6cm×60cm）への投入換算**：穴の純容積（約1.7L）＋上部の盛りを含め実効 **2.0L／穴** として算出。60L袋1袋で **30穴分**、今回の4.0㎥バッチで **約2,000穴分** に相当する。
+- **投入燃料の実測（集材距離が短い最適ポイントでの施工）**：
+  - バックホー（ヤンマーB5）：軽油 12 L
+  - 小型チェーンソー：燃料3回給油（約0.8〜1.0 L目安）＋チェーンオイル
+  - エンジンポンプ（消火・急冷用）：ガソリン 1.5 L
+- **重量・CO₂固定換算（Weight & CO₂ Sequestration Estimate）**：
+  - 推定乾燥重量：約 1,000 kg（1.0 t ※かさ比重 250 kg/㎥ として算出）
+  - **実効CO₂長期固定量：約 2.9 t（2,900 kg）**（※固定炭素率 80% 換算。実効レンジ：約 2.5〜3.1 t、純炭素換算の理論上限：約 3.7 t）
+- **実測カーボン収支（Field Carbon Balance: Operational Emissions vs. Sequestration）**：
+  - 上記燃料の燃焼によるCO₂排出量は合計 **約 37 kg**（軽油 2.58 kg/L、ガソリン 2.32 kg/L 換算）。
+  - 実効CO₂固定量（約 2,900 kg）に対する投入エネルギー由来の排出は **約 1.3%（排出：固定 ≒ 1：78 ※理論上限ベースで約 1：100）** に抑えられており、重力集材と直下炭化の組み合わせによる高いエネルギー効率（EROI > 1）を実証した。
+
+> **Measured Carbon Balance (English Summary):**
+> - **Estimated Biochar Mass**: ~1,000 kg (1.0 t, assuming bulk density of 250 kg/m³).
+> - **Effective CO₂ Sequestration**: **~2.9 t (2,900 kg)** assuming 80% fixed carbon content (practical range: 2.5–3.1 t; theoretical pure-carbon ceiling: ~3.7 t).
+> - **Operational Fuel Emissions**: **~37 kg CO₂** total (12 L diesel + ~1.0 L chainsaw fuel + 1.5 L gasoline for quenching pump).
+> - **Net Ratio**: Operational emissions represent only **~1.3%** of effective sequestered carbon (**Emission-to-Sequestration Ratio ≈ 1 : 78**, or ~1 : 100 at theoretical ceiling), demonstrating a strongly energy-positive on-site process.
 
 ## 2. 施工プロトコル / Installation Protocol（地下60cm竹炭縦穴グリッド）
 
@@ -166,17 +177,24 @@ This open-source protocol provides a field-tested, **energy-positive (EROI > 1)*
 4. **施工完了後のホダ場環境（清浄化・空間整備）**
    ![施工完了](IMG_9514.JPG)
 
-#### 3. 電位と炭素環境による作用メカニズム
-- **電位勾配の形成と菌糸活性化（DIET）**: 地中深部（60cm）の安定した還元電位を地表および榾木の足元へ直結することで、原木内のシイタケ菌糸の酸化ストレスを解除。水分・ミネラルの吸い上げと細胞分裂を促し、子実体の肉厚化と一斉発芽（原基形成）を誘導します。
-- **合掌ドーム内の微気象・水分制御**: センターラインの縦穴が降雨・散水時の排水路兼貯水・気化ポンプとして機能し、左右の榾木へ均等に生きた湿気と還元イオンを供給します。
-- **キノコバエ・トビムシの自然抑制（無農薬防除）**:
-  - 地面の過湿・酸欠による腐敗臭（誘引ガス）をポーラス竹炭が吸着・分解し、キノコバエの飛来・産卵シグナルを遮断。
-  - 還元電位と放線菌の活性化により雑菌（トリコデルマ等のカビ類）の繁殖を抑え、キノコバエ幼虫およびトビムシの異常発生（食害）の温床を根本から消去します。
-- **空間の清浄化**: 施工直後より腐敗揮発性ガスの吸着と電位安定により、ホダ場全体の空気が澄み渡る環境変化を確認。
+#### 3. 作用仮説（Working Hypothesis）と現場の一次観察
+
+本プロトコルで確認された環境・品質変化の背後にあるメカニズムについて、現時点の現場観察ファクトと、物理・電気化学的な作用仮説を以下の通り整理する（今後、ORP計等による定量計測で検証予定）。
+
+**【確認された一次観察ファクト / Observed Field Facts】**
+- **空間・臭気の変化**：施工直後より、ホダ場直下の嫌気性腐敗臭（ドブ臭）が軽減し、空間全体の空気が澄み渡る変化を確認。
+- **子実体品質と害虫抑制の傾向**：施工区画において、雑菌臭のない強い芳香、純白で緻密なヒダ、および高い弾力を持つ肉厚な子実体の発生を確認（対照区との定量比較は2027年春子シーズン以降に継続検証）。
+
+**【物理・電気化学的な作用仮説 / Working Hypotheses】**
+- **電位勾配の形成と菌糸活性化（DIET仮説）**：地中深部（60cm）と地表・榾木足元を高導電性ポーラス竹炭で直結することで、土壌内の電子伝達（DIET）および酸化還元環境の整流を促し、原木内シイタケ菌糸の酸化ストレスを軽減している可能性。
+- **合掌ドーム内の微気象・水分制御**：センターラインの縦穴が降雨・散水時の排水路兼貯水・気化ポンプとして機能し、滞留水による酸欠を防ぎながら左右の榾木へ適正な湿気を供給している可能性。
+- **キノコバエ・トビムシの自然抑制（無農薬防除）**：ポーラス竹炭による嫌気性腐敗ガス（誘引シグナル）の吸着・分解と、通気性改善に伴う好気性微生物相（放線菌等）の優勢化により、雑菌（トリコデルマ等）や害虫幼虫の温床が根本から縮小している可能性。
 
 > **Field Implementation: Log-Grown Shiitake Yard Protocol (Center-Line Vertical Bamboo Charcoal Grounding)**  
 > - **Specifications**: 6cm diameter × 60cm depth × 1.0m pitch, installed along the center line between A-frame (Gassho) shiitake logs, followed by surface leveling with porous bamboo charcoal (700–900°C).  
-> - **Mechanism**: Establishes a vertical redox potential gradient (DIET) that activates shiitake mycelium growth, regulates moisture/humidity, and naturally suppresses fungus gnats (*Sciaridae*) and springtails (*Collembola*) without synthetic pesticides by eliminating anaerobic decay odors and mold growth.
+> - **Observed Facts**: Immediate reduction of anaerobic decay odors in the yard, accompanied by dense, aromatic, thick-fleshed fruiting bodies with pure-white gills (quantitative comparison with the untreated control zone is ongoing).  
+> - **Working Hypotheses**: The conductive vertical biochar grid may establish a vertical redox/electron-transfer pathway (DIET), regulate microclimate moisture by eliminating stagnant anaerobic zones, and suppress fungus gnats (*Sciaridae*) and springtails (*Collembola*) without pesticides by adsorbing attractant decay gases and discouraging competing molds.
+
 
 ---
 
