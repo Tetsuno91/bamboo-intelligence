@@ -124,7 +124,28 @@ This open-source protocol provides a field-tested, **energy-positive (EROI > 1)*
 > - **Effective CO₂ Sequestration**: **~2.9 t (2,900 kg)** assuming 80% fixed carbon content (practical range: 2.5–3.1 t; theoretical pure-carbon ceiling: ~3.7 t).
 > - **Operational Fuel Emissions**: **~37 kg CO₂** total (12 L diesel + ~1.0 L chainsaw fuel + 1.5 L gasoline for quenching pump).
 > - **Net Ratio**: Operational emissions represent only **~1.3%** of effective sequestered carbon (**Emission-to-Sequestration Ratio ≈ 1 : 78**, or ~1 : 100 at theoretical ceiling), demonstrating a strongly energy-positive on-site process.
+### 品質検証：高温炭化・導電性実測ログ / Quality Verification: Electrical Conductivity
 
+焼き上がったポーラス竹炭（孟宗竹チップ）の炭化度と電気的ネットワーク形成を、市販デジタルマルチテスター（OHM `TST-TDR202`）を用いて現場の堆積層（表面乾燥状態）のまま実測検証。
+
+- **測定結果（Measurement Data / 2026-11-30）**:
+
+| 測定条件 / Condition | 接触状態 / Contact | 抵抗値 / Resistance | 備考 / Notes |
+| :--- | :--- | :---: | :--- |
+| 炭1片（両端） / Single piece | 押し当て / Pressed | **16.6 – 16.7 Ω** | 導通ブザー鳴動（800℃以上の高温炭化） |
+| 堆積層・近〜中距離（約20–30cm） / Bulk pile (short–mid) | 押し当て / Pressed | **75.7 Ω** | 押圧下での高い層導通 |
+| 堆積層・中距離（約20–30cm） / Bulk pile (mid) | 手放し / Self-weight | **134.0 Ω** | 自重のみで導通ネットワーク形成 |
+| 堆積層・広め / Bulk pile (wide) | 手放し / Self-weight | **411 Ω** (`.411 kΩ`) | 距離を広げても 0.4 kΩ 台を維持 |
+| 堆積層・リード最大幅 / Bulk pile (max span) | 手放し / Self-weight | **790 Ω** (`.790 kΩ`) | 広範囲でも 1 kΩ 未満で連続導通 |
+
+- **高温黒鉛化の実証 (800°C+ Graphitization)**: 一般的な低温バイオチャー（400〜550℃）は絶縁体（`OL` または数MΩ以上）となるが、単片で **16.6〜16.7 Ω**（導通ブザー連続鳴動）を記録。タール分が抜けきった 800℃以上の高温炭化・高安定炭素グレードであることを実証。
+- **自重による3次元導電ネットワーク (Self-Weight Conductive Network)**: 砕いた炭チップの堆積層に対し、手放し（自重のみ）でリードを最大幅まで広げても絶縁（`OL`）に飛ばず **790 Ω** に収束。押圧により `134.0 Ω → 75.7 Ω` へ半減する特性から、地下60cm縦穴への充填・締固め・湿潤化によってさらに強固な電子伝達インフラ（DIET・静電的アース効果）として機能する物理的裏付けとなる。
+
+- **実測エビデンス (Visual Evidence)**:
+  - [単片導通ブザー実測動画（16.6–16.7 Ω）](IMG_9756.MOV)
+  - ![堆積層・リード最大幅での自重導通実測（790 Ω）](IMG_9770.JPG)
+
+---
 ## 2. 施工プロトコル / Installation Protocol（地下60cm竹炭縦穴グリッド）
 
 ### Step 1：エンジンオーガーによる地下60cm縦穴の穿孔
