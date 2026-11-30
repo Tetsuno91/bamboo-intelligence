@@ -142,7 +142,11 @@ This open-source protocol provides a field-tested, **energy-positive (EROI > 1)*
 - **自重による3次元導電ネットワーク (Self-Weight Conductive Network)**: 砕いた炭チップの堆積層に対し、手放し（自重のみ）でリードを最大幅まで広げても絶縁（`OL`）に飛ばず **790 Ω** に収束。押圧により `134.0 Ω → 75.7 Ω` へ半減する特性から、地下60cm縦穴への充填・締固め・湿潤化によってさらに強固な電子伝達インフラ（DIET・静電的アース効果）として機能する物理的裏付けとなる。
 
 - **実測エビデンス (Visual Evidence)**:
-  - [単片導通ブザー実測動画（16.6–16.7 Ω）](IMG_9756.MOV)
+ 
+
+https://github.com/user-attachments/assets/e5b4b41f-4add-4f93-a64c-d939b6ed37b4
+
+
   - ![堆積層・リード最大幅での自重導通実測（790 Ω）](IMG_9770.JPG)
 
 ---
