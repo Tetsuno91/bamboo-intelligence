@@ -1,7 +1,7 @@
 record_id,month,elapsed_months,site_role,grid_status,target_layer,indicator_or_metric,observation_summary,media_file
-OBS-001,2024-07,0,treatment,inside_grid,soil_intervention,grid_installation,"60cm depth / 60cm pitch / 60mm dia vertical grid drilled on slope and filled with high-temperature porous bamboo charcoal",media/t00_trt_install.jpg
-OBS-002,2026-12,29,control,outside_grid,ground_vegetation,Piper_kadsura,"Dense monoculture cover correlating with 5-8cm compacted hardpan layer and root zone stagnation",media/t29_ctrl_ground.jpg
-OBS-003,2026-12,29,treatment,inside_grid,ground_vegetation,Pteridium_aquilinum,"Breakup of monoculture; bracken fern and mixed herbaceous layer established within grid",media/t29_trt_ground.jpg
-OBS-004,2026-12,29,treatment,inside_grid,ground_vegetation,Angelica_keiskei_Rubus_buergeri,"Recovery indicators (Ashitaba and Fuyu-ichigo) coexisting within grid",media/t29_trt_recovery.jpg
-OBS-005,2026-12,29,treatment,inside_grid,crop_canopy,Citrus_sp,"Healthy foliage density and uniform fruit load under zero-fertilizer management",media/t29_trt_canopy.jpg
-OBS-006,2026-12,29,comparison,inside_vs_outside,crop_fruit,fruit_morphology,"Same-day harvest on same slope; Treatment (top): larger, smoother peel, timely yellowing vs Control (bottom): smaller, coarse peel, delayed coloring",media/t29_cmp_fruit.jpg
+OBS-001,2024-07,0,treatment,inside_grid,soil_intervention,grid_installation,"60cm depth / 60cm pitch / 60mm dia vertical grid drilled on slope and filled with high-temperature porous bamboo charcoal",media/t00_trt_install.jpg.JPG
+OBS-002,2026-12,29,control,outside_grid,ground_vegetation,Piper_kadsura,"Dense monoculture cover correlating with 5-8cm compacted hardpan layer and root zone stagnation",media/t29_ctrl_ground.jpg.JPG
+OBS-003,2026-12,29,treatment,inside_grid,ground_vegetation,Pteridium_aquilinum,"Breakup of monoculture; bracken fern and mixed herbaceous layer established within grid",media/t29_trt_ground.jpg.JPG
+OBS-004,2026-12,29,treatment,inside_grid,ground_vegetation,Angelica_keiskei_Rubus_buergeri,"Recovery indicators (Ashitaba and Fuyu-ichigo) coexisting within grid",media/t29_trt_recovery.jpg.JPG
+OBS-005,2026-12,29,treatment,inside_grid,crop_canopy,Citrus_sp,"Healthy foliage density and uniform fruit load under zero-fertilizer management",media/t29_trt_canopy.jpg.JPG
+OBS-006,2026-12,29,comparison,inside_vs_outside,crop_fruit,fruit_morphology,"Same-day harvest on same slope; Treatment (top): larger, smoother peel, timely yellowing vs Control (bottom): smaller, coarse peel, delayed coloring",media/t29_cmp_fruit.jpg.JPG
